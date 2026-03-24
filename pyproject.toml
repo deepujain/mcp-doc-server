@@ -1,0 +1,12 @@
+[project]
+name = "mcp-doc-server"
+version = "0.1.0"
+description = "Example MCP servers for the Medium article: building AI agent integrations with the Model Context Protocol"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Deepak Jain", email = "deepujain@gmail.com" }]
+dependencies = [
+    "mcp[cli]>=1.26.0",
+    "pydantic>=2.12.5",
+]
